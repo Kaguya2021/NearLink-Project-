@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Part 1: Brand & Onboarding -->
+    <string name="app_name">NearLink</string>
+    <string name="brand_subtitle">OFFLINE MESSENGER</string>
+    <string name="home_headline">Общайтесь рядом</string>
+    <string name="home_subtitle">Общение без интернета. Только локальная сеть</string>
+    <string name="action_host_title">HOST</string>
+    <string name="action_host_subtitle">Создать комнату</string>
+    <string name="action_people_title">PEOPLE</string>
+    <string name="action_people_subtitle">Подключиться к комнате</string>
+    <string name="host_title">Создание комнаты</string>
+    <string name="host_waiting_title">Ожидание запуска</string>
+    <string name="host_waiting_subtitle">Устройство готово стать локальной точкой обмена сообщениями без интернета</string>
+    <string name="host_preparing_title">Подготовка режима HOST</string>
+    <string name="host_preparing_subtitle">Экран готов к подключению локального модуля сети на следующем этапе</string>
+    <string name="host_start_action">Подготовить комнату</string>
+    <string name="host_stop_action">Вернуться в ожидание</string>
+    <string name="open_chats_preview">Открыть чаты (предпросмотр)</string>
+    <string name="people_title">Поиск комнат</string>
+    <string name="people_scanning_title">Ищем комнаты рядом</string>
+    <string name="people_scanning_subtitle">Сканирование доступной локальной Wi-Fi сети без ручного ввода адресов</string>
+    <string name="people_empty_title">Комнаты пока не найдены</string>
+    <string name="people_empty_subtitle">Убедитесь, что устройство рядом открыло режим HOST в той же локальной сети</string>
+    <string name="people_retry_action">Повторить поиск</string>
+    <string name="people_stop_action">Остановить поиск</string>
+    <string name="back_cd">Назад</string>
+
+    <!-- Part 2: Main Messenger -->
+    <string name="status_offline">OFFLINE</string>
+    <string name="search_chats_hint">Поиск чатов, людей и сообщений</string>
+    <string name="search_cd">Поиск</string>
+    <string name="clear_search_cd">Очистить поиск</string>
+    <string name="menu_cd">Меню</string>
+    <string name="menu_new_chat">Новый чат</string>
+    <string name="menu_mark_all_read">Отметить всё прочитанным</string>
+    <string name="menu_reset_demo">Сбросить демо-данные</string>
+    <string name="menu_back_home">На главный экран</string>
+    <string name="demo_preview_badge">Демо-данные для предпросмотра · сеть подключится позже</string>
+    <string name="chats_empty_search_title">Ничего не найдено</string>
+    <string name="chats_empty_search_subtitle">Попробуйте изменить запрос или начать новую переписку</string>
+    <string name="fab_new_chat_cd">Создать новый чат</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_chats">Чаты</string>
+    <string name="nav_people">Люди</string>
+    <string name="nav_transfer">Передача</string>
+    <string name="nav_settings">Настройки</string>
+
+    <!-- Tabs -->
+    <string name="peers_tab_title">Люди</string>
+    <string name="peers_tab_subtitle">Участников: %1$d</string>
+    <string name="peers_connection_status">OFFLINE · ДЕМО</string>
+    <string name="peers_search_hint">Имя, никнейм или локальный ID</string>
+    <string name="peers_empty_title">Участники не найдены</string>
+    <string name="peers_empty_subtitle">Попробуйте другой запрос или очистите фильтр</string>
+    <string name="peers_section_owner">Владелец</string>
+    <string name="peers_section_online">В сети</string>
+    <string name="peers_section_others">Остальные участники</string>
+    <string name="role_owner">Владелец</string>
+    <string name="role_admin">Админ</string>
+    <string name="role_member">Участник</string>
+
+    <string name="transfer_tab_title">Передача</string>
+    <string name="transfer_tab_subtitle">Локальный режим · Ожидание Wi-Fi</string>
+    <string name="transfer_status_ready">ОЖИДАНИЕ ФАЙЛОВ</string>
+    <string name="settings_tab_title">Настройки</string>
+    <string name="settings_tab_subtitle">Параметры офлайн-приложения NearLink</string>
+    <string name="settings_section_profile">Мой профиль</string>
+    <string name="settings_open_profile">Открыть профиль</string>
+    <string name="settings_section_network">Локальная сеть</string>
+    <string name="settings_offline_only_title">Только офлайн-режим</string>
+    <string name="settings_offline_only_subtitle">Без облачных серверов, Firebase и интернета</string>
+    <string name="settings_return_home">Вернуться к выбору HOST / PEOPLE</string>
+
+    <!-- New Chat -->
+    <string name="new_chat_title">Новый чат</string>
+    <string name="new_group_mode">Новая группа</string>
+    <string name="new_chat_search_hint">Поиск участников рядом</string>
+    <string name="group_name_hint">Название группы</string>
+    <string name="create_group_action">Создать группу</string>
+    <string name="cancel_group_mode">Отмена</string>
+    <string name="new_chat_no_users">Участники не найдены</string>
+    <string name="new_chat_selected_count">Выбрано: %1$d</string>
+
+    <!-- Part 3: Chat Detail -->
+    <string name="chat_status_online">В сети</string>
+    <string name="chat_status_offline">Не в сети</string>
+    <string name="chat_members_count">Участников: %1$d</string>
+    <string name="chat_input_hint">Сообщение…</string>
+    <string name="chat_reply_cancel_cd">Отменить ответ</string>
+    <string name="chat_menu_info">Информация о чате</string>
+    <string name="chat_menu_scroll_bottom">К последнему сообщению</string>
+    <string name="chat_menu_clear">Очистить историю</string>
+    <string name="chat_empty_messages">Сообщений пока нет. Напишите первым.</string>
+    <string name="chat_copied_notice">Текст скопирован</string>
+    <string name="chat_deleted_notice">Сообщение удалено</string>
+    <string name="chat_attach_notice">Выберите тип файла для локальной отправки</string>
+    <string name="chat_action_reply">Ответить</string>
+    <string name="chat_action_copy">Копировать</string>
+    <string name="chat_action_info">Информация</string>
+    <string name="chat_action_delete">Удалить</string>
+    <string name="chat_msg_info_title">О сообщении</string>
+    <string name="chat_msg_info_close">Закрыть</string>
+    <string name="chat_info_title">О переписке</string>
+    <string name="chat_info_group_title">О группе</string>
+    <string name="chat_info_participants">Участники</string>
+    <string name="chat_info_type_direct">Личная переписка (локальная сеть)</string>
+    <string name="chat_info_type_group">Групповой чат (локальная сеть)</string>
+    <string name="chat_info_demo_note">Это демонстрационная переписка для проверки интерфейса. Реальный обмен по Wi-Fi будет подключён на следующем этапе.</string>
+    <string name="chat_info_messages_count">Сообщений в истории: %1$d</string>
+
+    <!-- Part 4: Profiles & Room Management -->
+    <string name="profile_title">Профиль</string>
+    <string name="my_profile_title">Мой профиль</string>
+    <string name="profile_local_id">Локальный ID</string>
+    <string name="profile_room_info">Текущая комната</string>
+    <string name="profile_connection_status">Статус подключения</string>
+    <string name="profile_write_action">Написать</string>
+    <string name="profile_media_action">Посмотреть медиа</string>
+    <string name="profile_media_title">Общие медиа</string>
+    <string name="profile_media_empty">Общих фото и файлов пока нет.</string>
+    <string name="my_profile_name_label">Отображаемое имя</string>
+    <string name="my_profile_nickname_label">Никнейм</string>
+    <string name="my_profile_pick_avatar">Выбрать аватар</string>
+    <string name="my_profile_remove_avatar">Удалить аватар</string>
+    <string name="my_profile_save">Сохранить локально</string>
+    <string name="my_profile_saved_notice">Профиль сохранён на устройстве</string>
+    <string name="my_profile_no_reg_note">Регистрация, номер телефона и email не требуются. Данные хранятся только локально.</string>
+    <string name="member_action_view_profile">Открыть профиль</string>
+    <string name="member_action_make_admin">Назначить администратора</string>
+    <string name="member_action_remove_admin">Снять права администратора</string>
+    <string name="member_action_remove">Удалить из комнаты</string>
+    <string name="member_remove_confirm_title">Удалить участника?</string>
+    <string name="member_remove_confirm_body">Вы действительно хотите удалить «%1$s» из локальной комнаты (демо)?</string>
+    <string name="confirm_action">Удалить</string>
+    <string name="cancel_action">Отмена</string>
+    <string name="room_management_title">Управление комнатой</string>
+    <string name="room_owner_label">Владелец</string>
+    <string name="room_demo_management_note">Действия управления выполняются локально в режиме предпросмотра (без сетевой синхронизации).</string>
+
+    <!-- Part 5: Files, Media & Transfers -->
+    <string name="attach_sheet_title">Прикрепить файл</string>
+    <string name="attach_photo">Фото</string>
+    <string name="attach_photo_sub">Из галереи устройства</string>
+    <string name="attach_video">Видео</string>
+    <string name="attach_video_sub">Видеоролик из галереи</string>
+    <string name="attach_document">Документ</string>
+    <string name="attach_document_sub">PDF, DOCX, ZIP, TXT, APK и другие</string>
+    <string name="attach_demo_note">Файлы сохраняются локально и передаются напрямую по Wi-Fi в активной комнате.</string>
+    <string name="attachment_photo_label">Фото</string>
+    <string name="attachment_video_label">Видео</string>
+    <string name="attachment_document_label">Документ</string>
+    <string name="attachment_multiple_photos">Фото: %1$d</string>
+    <string name="attachment_import_error">Не удалось загрузить выбранный файл</string>
+    <string name="attachment_open_error">Не найдено приложение для открытия файла</string>
+    <string name="attachment_demo_no_file">Это демо-вложение для предпросмотра интерфейса</string>
+    <string name="attachment_saved_success">Файл сохранён на устройство</string>
+    <string name="attachment_save_error">Не удалось сохранить файл</string>
+    <string name="attachment_remove_cd">Удалить вложение</string>
+    <string name="media_viewer_save">Сохранить</string>
+    <string name="media_viewer_close">Закрыть</string>
+    <string name="media_viewer_video_error">Видео недоступно для воспроизведения (демо или повреждённый файл)</string>
+    <string name="shared_media_title">Медиа, видео и документы</string>
+    <string name="shared_media_count">Файлов: %1$d</string>
+    <string name="shared_media_tab_photos">Фото</string>
+    <string name="shared_media_tab_videos">Видео</string>
+    <string name="shared_media_tab_docs">Документы</string>
+    <string name="shared_media_search_docs">Поиск документов по имени</string>
+    <string name="shared_media_empty_photos">Фотографий пока нет</string>
+    <string name="shared_media_empty_videos">Видео пока нет</string>
+    <string name="shared_media_empty_docs">Документов пока нет</string>
+    <string name="transfer_filter_all">Все</string>
+    <string name="transfer_filter_active">Активные</string>
+    <string name="transfer_filter_completed">Завершённые</string>
+    <string name="transfer_send_photo">Фото</string>
+    <string name="transfer_send_video">Видео</string>
+    <string name="transfer_send_doc">Документ</string>
+    <string name="transfer_direction_out">Отправлено</string>
+    <string name="transfer_direction_in">Получено</string>
+    <string name="transfer_status_queued">В очереди</string>
+    <string name="transfer_status_transferring">Передача</string>
+    <string name="transfer_status_completed">Готово</string>
+    <string name="transfer_status_failed">Ошибка</string>
+    <string name="transfer_status_cancelled">Отменено</string>
+    <string name="transfer_action_cancel">Отмена</string>
+    <string name="transfer_action_retry">Повторить</string>
+    <string name="transfer_action_open">Открыть</string>
+    <string name="transfer_clear_completed">Очистить завершённые</string>
+    <string name="transfer_empty_title">Передач пока нет</string>
+    <string name="transfer_empty_subtitle">Выберите фото, видео или документ выше, чтобы начать локальную отправку</string>
+    <string name="transfer_pick_chat_title">Кому отправить?</string>
+    <string name="transfer_counters">Активных: %1$d · Завершено: %2$d</string>
+    <string name="transfer_demo_hint">Демо-симуляция прогресса до подключения Wi-Fi в этапе 7</string>
+
+    <!-- Part 6: Settings & Personalization -->
+    <string name="settings_group_appearance">Оформление и чат</string>
+    <string name="settings_group_appearance_sub">Тема, акценты, фон, шрифт и пузырьки</string>
+    <string name="settings_group_storage">Медиа и хранилище</string>
+    <string name="settings_group_storage_sub">Занятое место, кэш и сжатие фото</string>
+    <string name="settings_group_notifications">Уведомления и приватность</string>
+    <string name="settings_group_notifications_sub">Звук, вибрация, статус и прочтение</string>
+    <string name="settings_group_network">Сеть и комната</string>
+    <string name="settings_group_network_sub">Локальный IP, статус Wi-Fi и имя устройства</string>
+    <string name="settings_group_about">О приложении</string>
+    <string name="settings_group_about_sub">NearLink 1.0.0 · полностью офлайн</string>
+    <string name="settings_reset_all">Сбросить настройки</string>
+    <string name="settings_reset_confirm_title">Сбросить все настройки?</string>
+    <string name="settings_reset_confirm_body">Тема, акценты, шрифт, уведомления и параметры сети вернутся к значениям по умолчанию. Профиль и чаты сохранятся.</string>
+    <string name="settings_reset_done">Настройки сброшены по умолчанию</string>
+    <string name="settings_reset_confirm_btn">Сбросить</string>
+
+    <string name="appearance_title">Оформление и чат</string>
+    <string name="appearance_theme_label">Тема приложения</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="theme_midnight">Ночь</string>
+    <string name="theme_light">Светлая</string>
+    <string name="appearance_accent_label">Акцентный цвет</string>
+    <string name="appearance_wallpaper_label">Фон переписки</string>
+    <string name="wallpaper_default">Градиент</string>
+    <string name="wallpaper_grid">Сетка</string>
+    <string name="wallpaper_aurora">Сияние</string>
+    <string name="wallpaper_dots">Точки</string>
+    <string name="wallpaper_solid">Сплошной</string>
+    <string name="appearance_font_label">Размер текста сообщений</string>
+    <string name="font_compact">Компактный</string>
+    <string name="font_normal">Обычный</string>
+    <string name="font_large">Крупный</string>
+    <string name="font_xlarge">Очень крупный</string>
+    <string name="appearance_preview_in">Привет!</string>
+    <string name="appearance_preview_out">Супер, вижу!</string>
+    <string name="appearance_corners_label">Стиль углов пузырьков</string>
+    <string name="corners_classic">Классика</string>
+    <string name="corners_rounded">Округлые</string>
+    <string name="corners_sharp">Строгие</string>
+    <string name="appearance_compact_list">Компактный список чатов</string>
+    <string name="appearance_compact_list_sub">Уменьшает высоту строк и размер аватаров</string>
+    <string name="appearance_send_on_enter">Отправка по клавише Enter</string>
+    <string name="appearance_send_on_enter_sub">Enter отправляет сообщение вместо переноса строки</string>
+
+    <string name="storage_title">Медиа и хранилище</string>
+    <string name="storage_media_label">Локальные медиа</string>
+    <string name="storage_cache_label">Кэш миниатюр</string>
+    <string name="storage_files_count_label">Файлов сохранено</string>
+    <string name="storage_clear_cache">Очистить кэш миниатюр</string>
+    <string name="storage_clear_cache_title">Очистить кэш?</string>
+    <string name="storage_clear_cache_body">Будут удалены только временные миниатюры. Сами файлы, профиль и настройки останутся на месте.</string>
+    <string name="storage_clear_cache_btn">Очистить</string>
+    <string name="storage_cache_cleared">Кэш очищен: %1$s</string>
+    <string name="storage_compress_photos">Сжимать фото перед отправкой</string>
+    <string name="storage_compress_photos_sub">Уменьшает размер снимков и экономит память</string>
+    <string name="storage_autosave_media">Автосохранение входящих медиа</string>
+    <string name="storage_autosave_media_sub">Автоматически сохранять входящие фото и видео в галерею</string>
+    <string name="storage_autodownload_limit">Лимит автозагрузки документов</string>
+    <string name="storage_mb_format">%1$d МБ</string>
+
+    <string name="notif_privacy_title">Уведомления и приватность</string>
+    <string name="notif_section_title">Уведомления</string>
+    <string name="notif_enabled">Уведомления</string>
+    <string name="notif_sound">Звук сообщений</string>
+    <string name="notif_vibration">Вибрация</string>
+    <string name="notif_preview">Показывать текст сообщения</string>
+    <string name="privacy_section_title">Приватность</string>
+    <string name="privacy_online_status">Показывать статус «В сети»</string>
+    <string name="privacy_read_receipts">Отчёты о прочтении</string>
+    <string name="notif_part7_note">Уведомления и статусы прочтения применяются к входящим сообщениям в локальной Wi-Fi сети.</string>
+
+    <string name="network_title">Сеть и комната</string>
+    <string name="network_device_name">Имя устройства в локальной сети</string>
+    <string name="network_device_name_hint">Если пусто — используется имя из профиля</string>
+    <string name="network_save_name">Сохранить имя</string>
+    <string name="network_name_saved">Имя устройства сохранено</string>
+    <string name="network_status_title">Только офлайн · Wi-Fi / LAN</string>
+    <string name="network_status_body">Обнаружение устройств и обмен данными работают напрямую в локальной Wi-Fi сети без интернета.</string>
+
+    <string name="about_title">О приложении</string>
+    <string name="about_version">Версия 1.0.0</string>
+    <string name="about_tagline">Локальный офлайн-мессенджер без интернета, облачных серверов и регистрации.</string>
+    <string name="about_features_title">Что уже готово</string>
+    <string name="about_features_body">• Экраны HOST и PEOPLE, список чатов и поиск
+• Личные и групповые переписки, ответы, реакции
+• Профили, роли участников и локальный ID
+• Фото, видео, документы, галерея и вкладка «Передача»
+• Живые темы, акценты, фоны, шрифты и хранилище настроек</string>
+    <!-- Part 7: Реальный Wi-Fi / LAN транспорт -->
+    <string name="host_badge_active">ХОСТ АКТИВЕН</string>
+    <string name="host_badge_waiting">ОЖИДАНИЕ</string>
+    <string name="host_room_name_label">Название комнаты</string>
+    <string name="host_active_title">Комната активна в Wi-Fi</string>
+    <string name="host_peers_count">Участников: %1$d</string>
+    <string name="host_ip_label">Адрес для ручного подключения</string>
+    <string name="host_copy_ip">Скопировать</string>
+    <string name="host_ip_copied">Адрес комнаты скопирован</string>
+    <string name="host_open_chats">Перейти в чаты комнаты</string>
+    <string name="host_starting">Запуск…</string>
+
+    <string name="people_found_badge">НАЙДЕНО: %1$d</string>
+    <string name="people_connect_action">Подключиться</string>
+    <string name="people_connect_by_ip">Подключиться по IP</string>
+    <string name="people_ip_dialog_hint">Введите IP-адрес и порт, которые отображаются на экране HOST:</string>
+    <string name="people_open_demo">Открыть демо-режим</string>
+
+    <string name="network_state_hosting">Хост активен (Wi-Fi LAN)</string>
+    <string name="network_state_connected">Подключён к комнате (Wi-Fi LAN)</string>
+    <string name="network_state_no_wifi">Wi-Fi отключён</string>
+    <string name="network_state_demo">Демо-режим (без активного соединения)</string>
+    <string name="network_local_ip_label">Локальный IP устройства</string>
+    <string name="network_endpoint_label">Адрес комнаты</string>
+    <string name="network_peers_label">Подключено устройств</string>
+    <string name="network_status_body_part7">Обмен сообщениями и файлами работает напрямую в локальной Wi-Fi сети или через точку доступа без интернета и внешних серверов.</string>
+    <string name="network_disconnect_action">Отключиться / остановить комнату</string>
+    <string name="network_go_connect">Перейти к подключению</string>
+
+    <string name="notif_channel_name">Сообщения NearLink</string>
+    <string name="notif_channel_desc">Уведомления о входящих сообщениях в локальной Wi-Fi сети</string>
+    <string name="notif_hidden_preview">Новое сообщение в NearLink</string>
+    <string name="notif_new_attachment">Новое вложение</string>
+</resources>
+
