@@ -369,7 +369,7 @@ class RealFileTransferGateway(
         if (settings.autoSaveIncomingMedia &&
             (attachment.type == AttachmentType.IMAGE || attachment.type == AttachmentType.VIDEO)
         ) {
-            runCatching { mediaStorage.exportToDevice(attachment) }
+            runCatching { mediaStorage.exportMediaToGallery(attachment) }
         }
 
         _transfers.update { list ->
