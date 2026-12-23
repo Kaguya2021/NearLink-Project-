@@ -297,7 +297,7 @@ fun ChatDetailScreen(
                     }
                 }
 
-                AnimatedVisibility(
+                androidx.compose.animation.AnimatedVisibility(
                     visible = messages.isNotEmpty() && !isAtBottom,
                     enter = fadeIn(),
                     exit = fadeOut(),
@@ -403,8 +403,7 @@ fun ChatDetailScreen(
             onReplyClick = { detailViewModel.startReply(target) },
             onCopyClick = {
                 val textToCopy = target.text.ifBlank {
-                    target.attachments.joinToString("
-") { it.name }
+                    target.attachments.joinToString("\n") { it.name }
                 }
                 clipboard.setText(AnnotatedString(textToCopy))
                 detailViewModel.dismissContextMenu()
